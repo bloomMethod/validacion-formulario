@@ -44,7 +44,6 @@ Formly/
 ├── jest.config.js
 │
 ├── css/
-│   ├── styles.css
 │   └── styles-new.css
 │
 ├── scss/
