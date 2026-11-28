@@ -1,0 +1,50 @@
+@use "../abstracts/" as *;
+
+body {
+  background-color: $color-background;
+
+  .page {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    width: 1100px;
+    margin: 50px auto;
+    border-radius: $border-radius-large;
+    box-shadow: 1px 1px 50px rgba(0, 0, 0, 0.226);
+
+    .brand {
+      display: grid;
+      background: linear-gradient(
+        145deg,
+        #22294f 0%,
+        #34316f 55%,
+        $color-secondary 100%
+      );
+      padding: 30px;
+      border-radius: $border-radius-large 0px 0px $border-radius-large;
+    }
+    .form-panel {
+      padding: 80px 100px 30px 100px;
+      background-color: $color-surface;
+      border-radius: 0px $border-radius-large $border-radius-large 0px;
+    }
+  }
+}
+
+// RESPONSIVE
+
+@include mobile {
+  body {
+    .page {
+      width: 100%;
+      margin: 0px;
+      border-radius: 0px;
+      grid-template-columns: 1fr;
+      .brand {
+        border-radius: 0px;
+      }
+      .form-panel {
+        padding: 50px 25px 30px 25px;
+      }
+    }
+  }
+}

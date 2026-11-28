@@ -1,0 +1,106 @@
+@use "../abstracts/" as *;
+
+.form-panel {
+  &__meta {
+    margin-bottom: 20px;
+    span {
+      color: $color-primary;
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: normal;
+    }
+  }
+  &__content {
+    margin-bottom: 30px;
+    h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    p {
+      color: rgba(0, 0, 0, 0.637);
+      font-size: 14px;
+    }
+  }
+}
+
+.form-panel {
+  &__label {
+    font-size: 12px;
+    color: black;
+    font-weight: bold;
+  }
+  &__input-wrap {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    padding: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.062);
+    border-radius: $border-radius;
+    margin: 10px 0px;
+    input {
+      border: none;
+      background-color: $color-surface;
+    }
+    &--password {
+      margin: 10px 0px 0px 0px;
+    }
+  }
+  &__hint {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.679);
+  }
+}
+
+.form-panel {
+  &__form {
+    button {
+      display: inline-block;
+      width: 100%;
+      border: none;
+      padding: 16px 0px;
+      margin: 15px 0px 20px 0px;
+      border-radius: $border-radius;
+      cursor: pointer;
+      color: $color-text-light;
+      background-color: $color-primary;
+      transition: transform 0.2s;
+      font-weight: bold;
+      box-shadow: $shadow-default;
+    }
+    button:hover {
+      transform: translateY(-2px);
+      background-color: #5145d4;
+      box-shadow: $shadow-default;
+    }
+    > p {
+      font-size: 14px;
+      text-align: center;
+      color: $color-text-muted;
+      margin-bottom: 20px;
+    }
+  }
+  &__footer {
+    display: flex;
+    justify-content: space-between;
+    color: $color-text-muted;
+    span {
+      font-size: 12px;
+    }
+  }
+}
+
+@include mobile {
+  .form-panel {
+    &__content {
+      h2 {
+        font-size: 28px;
+      }
+    }
+    &__form {
+      p {
+        font-size: 10px;
+      }
+    }
+  }
+}

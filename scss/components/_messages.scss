@@ -1,0 +1,45 @@
+@use "../abstracts/" as *;
+
+.form-panel {
+  &__input-wrap {
+    &--focus {
+      border: 1px solid $color-primary;
+      box-shadow: $shadow-default;
+    }
+    &--error {
+      border: 1px solid rgba(255, 0, 0, 0.805);
+      box-shadow: $shadow-default;
+    }
+    &--writing {
+      border: 1px solid $color-primary;
+      box-shadow: $shadow-default;
+    }
+  }
+  &__error {
+    color: red;
+    text-align: left;
+    font-size: 11px;
+    margin-bottom: 0px;
+  }
+
+  &__success {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 500px;
+    text-align: center;
+    padding: 30px 20px;
+
+    h2 {
+      color: $color-primary;
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #777;
+      font-size: 14px;
+    }
+  }
+}

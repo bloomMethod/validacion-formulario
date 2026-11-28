@@ -1,0 +1,136 @@
+@use "../abstracts/" as *;
+
+.brand {
+  &__logo {
+    margin-bottom: 100px;
+    a {
+      display: grid;
+      grid-template-columns: 45px 100px;
+      align-items: center;
+      text-decoration: none;
+      color: white;
+      img {
+        width: 35px;
+      }
+      span {
+        font-size: 25px;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+.brand {
+  &__intro {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    align-items: center;
+    margin-bottom: 20px;
+    p {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.752);
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+  }
+  &__dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background-color: $color-accent;
+    justify-self: center;
+    border-radius: 50%;
+    box-shadow: 0 0 0 5px rgba(168, 240, 208, 0.12);
+  }
+  &__title {
+    margin-bottom: 20px;
+    h2 {
+      font-size: 45px;
+      color: white;
+      font-weight: bold;
+    }
+    span {
+      color: rgba(255, 255, 255, 0.652);
+      font-size: 40px;
+      font-weight: bold;
+    }
+  }
+  &__description {
+    p {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.601);
+    }
+  }
+}
+
+.brand {
+  &__footer {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    align-items: center;
+    align-self: flex-end;
+  }
+  &__check {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-color: rgba(168, 240, 208, 0.16);
+    border-radius: 50%;
+    span {
+      display: inline-block;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      color: $color-accent;
+      font-size: 18px;
+      position: relative;
+      top: 4px;
+      font-weight: bold;
+    }
+  }
+  &__record {
+    color: $color-text-light;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  &__note {
+    color: rgba(255, 255, 255, 0.504);
+    font-size: 10px;
+  }
+}
+
+@include mobile {
+  .brand {
+    &__logo {
+      display: none;
+    }
+
+    &__intro {
+      grid-template-columns: 20px 1fr;
+    }
+
+    &__dot {
+      justify-self: flex-start;
+    }
+    &__title {
+      h2 {
+        font-size: 35px;
+      }
+      .desktop {
+        display: none;
+      }
+      span {
+        font-size: 30px;
+      }
+    }
+    &__description {
+      p {
+        font-size: 15px;
+      }
+    }
+    &__footer {
+      display: none;
+    }
+  }
+}

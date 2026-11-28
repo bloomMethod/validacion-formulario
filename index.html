@@ -1,98 +1,100 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Crear Cuenta | Formly</title>
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/styles-new.css" />
   </head>
   <body>
-    <div class="div-content">
-      <div class="left-content">
-        <div class="logo">
+    <div class="page">
+      <div class="brand">
+        <div class="brand__logo">
           <a href="index.html">
             <img src="img/logo.jpg" alt="" />
             <span>formly.</span>
           </a>
         </div>
-        <div class="content">
-          <div class="empezar">
-            <span class="dot"></span>
+        <div class="brand__content">
+          <div class="brand__intro">
+            <span class="brand__dot"></span>
             <p>tu espacio empieza aquí</p>
           </div>
-          <div class="title">
+          <div class="brand__title">
             <h2>Una cuenta.</h2>
             <span>Un nuevo <br class="desktop"/>comienzo.</span>
           </div>
-          <div class="description">
+          <div class="brand__description">
             <p>
               Crea tu cuenta en unos instantes. Nosotros comprobamos que todo
               esté correcto antes de continuar.
             </p>
           </div>
         </div>
-        <div class="sign-in">
-          <div class="checked">
+        <div class="brand__footer">
+          <div class="brand__check">
             <span>✓</span>
           </div>
-          <div class="registration">
-            <p class="record">Registro sencillo y claro</p>
-            <p class="light">Te indicamos cómo corregir cualquier dato.</p>
+          <div class="brand__registration">
+            <p class="brand__record">Registro sencillo y claro</p>
+            <p class="brand__note">Te indicamos cómo corregir cualquier dato.</p>
           </div>
         </div>
       </div>
-      <div class="right-content">
-        <div class="create-acc">
+      <div class="form-panel">
+        <div class="form-panel__meta">
           <span>crear cuenta - </span>
           <span>01/11/2026</span>
         </div>
-        <div class="content">
+        <div class="form-panel__content">
           <h2>¡Qué bueno tenerte aquí!</h2>
           <p>
             ¡Qué bueno verte de nuevo, <span id="user-name"></span>! Puedes
             actualizar tus datos.
           </p>
         </div>
-        <div class="form-section">
-          <form action="" id="form" class="form" novalidate>
-            <div class="field">
-              <label for="name" class="label">Nombre Completo</label>
-              <div class="input-wrap">
+        <div class="form-panel__section">
+          <form action="" id="form" class="form-panel__form" novalidate>
+            <div class="form-panel__field">
+              <label for="name" class="form-panel__label">Nombre Completo</label>
+              <div class="form-panel__input-wrap">
                 <span>👤</span>
-                <input type="text" name="name" placeholder="Ej: Meg skelton" class="input" />
+                <input type="text" name="name" id="name" placeholder="Ej: Meg skelton" class="form-panel__input" />
               </div>
             </div>
-            <div class="field">
-              <label for="email" class="label">Correo electronico</label>
-              <div class="input-wrap">
+            <div class="form-panel__field">
+              <label for="email" class="form-panel__label">Correo electronico</label>
+              <div class="form-panel__input-wrap">
                 <span>✉</span>
-                <input type="email" name="email" placeholder="nom@email.com" class="input" />
+                <input type="email" name="email" id="email" placeholder="nom@email.com" class="form-panel__input" />
               </div>
             </div>
-            <div class="field">
-              <label for="password" class="label">Contraseña</label>
-              <div class="input-wrap clave">
+            <div class="form-panel__field">
+              <label for="password" class="form-panel__label">Contraseña</label>
+              <div class="form-panel__input-wrap form-panel__input-wrap--password">
                 <span>🔑</span>
                 <input
                   type="password"
+                  id="password"
                   name="password"
                   placeholder="Minimo 6 caracteres"
-                  class="input"
+                  class="form-panel__input"
                 />
               </div>
-              <small class="small">Utiliza al menos 6 caracteres</small>
+              <small class="form-panel__hint">Utiliza al menos 6 caracteres</small>
             </div>
-            <div class="field">
-              <label for="ConfirmarPassword" class="label">
+            <div class="form-panel__field">
+              <label for="confirmarPassword" class="form-panel__label">
                 Confirmar Contraseña
               </label>
-              <div class="input-wrap">
+              <div class="form-panel__input-wrap">
                 <span>🔑</span>
                 <input
                   type="password"
+                  id="confirmarPassword"
                   name="confirmarPassword"
                   placeholder="Repite tu contraseña"
-                  class="input"
+                  class="form-panel__input"
                 />
               </div>
             </div>
@@ -100,12 +102,12 @@
             <p>🏳️ Tus datos se validan en este dispositivo.</p>
           </form>
         </div>
-        <footer>
+        <footer class="form-panel__footer">
           <span>© 2026 Formly</span>
           <span>Hecho para empezar con buen pie</span>
         </footer>
       </div>
     </div>
-    <script src="js/script.js"></script>
+    <script type="module" src="js/script.js"></script>
   </body>
 </html>
